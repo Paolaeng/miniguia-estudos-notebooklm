@@ -28,5 +28,3 @@ O Docker resolve o problema do "na minha máquina funciona". Ele empacota a apli
 - **Container:** Instância viva da imagem.
 - **Volume:** Onde os dados são salvos para não sumirem.
 
-### Prompts Úteis para Revisão
-- "Crie um quiz de 5 perguntas sobre Docker Compose baseado nas fontes."
